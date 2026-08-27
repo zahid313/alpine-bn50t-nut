@@ -52,5 +52,10 @@ If you want to backup your configuration state exactly as it was installed, run:
 sudo ./backup-bn50t.sh
 ```
 
+## 📄 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This means you can freely use, modify, and distribute this software, but the authors are not held responsible for any loss or damages arising from its use.
+
 ---
 *Built to bring enterprise-grade OMRON UPS reliability to lightweight Alpine Linux servers.*
